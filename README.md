@@ -2,9 +2,7 @@
 
 This dark theme pairs the Everforest palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Canopy, Cascade, Stillwater, Overgrown](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Canopy, Cascade, Stillwater, Overgrown](screenshots/gallery.webp)
 
 ## Install
 
